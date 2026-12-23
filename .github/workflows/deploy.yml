@@ -15,7 +15,7 @@ env:
   ECR_REPOSITORY: hello-world-app
   EKS_CLUSTER_NAME: hello-world-eks
   K8S_DEPLOYMENT_NAME: hello-world-app
-  K8S_CONTAINER_NAME: hello-world-app
+  K8S_CONTAINER_NAME: hello-world-container
 
 jobs:
   deploy:
