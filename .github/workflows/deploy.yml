@@ -4,7 +4,7 @@ name: Hello World - CI/CD Pipeline
 on:
   push:
     branches:
-      - main
+      - production
 
 permissions:
   id-token: write
