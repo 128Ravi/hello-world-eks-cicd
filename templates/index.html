@@ -2,11 +2,11 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Python Web Application</title>
+    <title>My Python Web Application - V2</title>
     <style>
         body {
             font-family: Arial, sans-serif;
-            background-color: #f0f4f8;
+            background: linear-gradient(135deg, #dbeafe, #e0e7ff);
             text-align: center;
             padding-top: 100px;
         }
@@ -21,7 +21,7 @@
         }
 
         h1 {
-            color: #2563eb;
+            color: #16a34a;
         }
 
         p {
@@ -29,8 +29,17 @@
             font-size: 18px;
         }
 
+        .version {
+            color: white;
+            background: #16a34a;
+            padding: 10px 20px;
+            border-radius: 20px;
+            display: inline-block;
+            font-weight: bold;
+        }
+
         button {
-            background-color: #2563eb;
+            background-color: #16a34a;
             color: white;
             padding: 12px 25px;
             border: none;
@@ -39,24 +48,26 @@
         }
 
         button:hover {
-            background-color: #1d4ed8;
+            background-color: #15803d;
         }
     </style>
 </head>
 
 <body>
-
     <div class="container">
         <h1>Hello World!</h1>
 
         <p>Welcome to My Python Web Application.</p>
 
-        <p>Successfully built using Python Flask.</p>
+        <p>Successfully deployed using GitHub Actions and Amazon EKS.</p>
 
-        <button onclick="alert('Your application is working successfully!')">
+        <div class="version">VERSION 2.0</div>
+
+        <p>CI/CD Pipeline Deployment Successful!</p>
+
+        <button onclick="alert('Version 2.0 is working successfully!')">
             Click Me
         </button>
     </div>
-
 </body>
 </html>
